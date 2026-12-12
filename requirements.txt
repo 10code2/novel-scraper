@@ -1,0 +1,11 @@
+# 依赖：Python 3.10+（在 3.14.6 上验证，cp3xx 轮子齐全，无需编译器）
+requests>=2.31
+beautifulsoup4>=4.12
+
+# 字体反混淆（站点用 @font-face + 私有区码位时）
+fonttools>=4.40
+brotli>=1.1          # 字体是 woff2 时需要
+
+# 图片字还原（站点把汉字渲染成小图时）
+pillow>=10.0
+numpy>=1.26

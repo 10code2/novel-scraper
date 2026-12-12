@@ -1,0 +1,21 @@
+# 运行时产物：不要提交
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# 抓取结果（正文有版权，且体积大）
+*.txt
+!requirements.txt
+段评/
+.chapters/
+failed.txt
+
+# 站点衍生数据，每台机器自己重建
+font_img_map.json
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
